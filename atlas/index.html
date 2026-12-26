@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Agent Atlas 數據鏡像 · 免費 Agent 入門底座</title>
+<meta name="description" content="CC BY 4.0 數據鏡像：44 個 personal AI agents 的地區、入口價與能力，附台灣／香港／中國大陸補位與五家免費層深挖。">
+<style>
+:root{color-scheme:light dark;--bg:#f7f5ef;--card:#fffdf8;--ink:#1c1a15;--mut:#6b6659;--line:#ddd6c7;--acc:#0f6b4f;--yes:#0f6b4f;--part:#a86a00;--no:#b03a2e;--unc:#8a8578}
+@media(prefers-color-scheme:dark){:root{--bg:#141311;--card:#1d1c19;--ink:#ece7da;--mut:#a39c8c;--line:#35322b;--acc:#4cc9a0;--yes:#4cc9a0;--part:#e0a83e;--no:#e07a6b;--unc:#8a8578}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;line-height:1.6}
+main{max-width:1080px;margin:0 auto;padding:28px 18px 56px}
+h1{font-size:clamp(26px,4.5vw,40px);margin:0 0 6px;line-height:1.25}
+.sub{color:var(--mut);max-width:46em;margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.meta span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;background:var(--card)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+input,select{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+input{flex:1;min-width:200px}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:760px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--card);font-size:12.5px;color:var(--mut);letter-spacing:.02em}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--yes);font-weight:600}.partial{color:var(--part);font-weight:600}.no{color:var(--no);font-weight:600}.unclear{color:var(--unc)}
+small{color:var(--mut)}a{color:var(--acc)}
+section{margin-top:36px}h2{font-size:21px;margin:0 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:16.5px}.card p{margin:0 0 8px;font-size:14px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
+code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.92em}
+</style>
+</head>
+<body>
+<main>
+<h1>Personal Agent Atlas 數據鏡像</h1>
+<p class="sub">44 個 personal AI agents 的地區可用性、入口價與九項能力，逐格帶來源與查核日期。本頁是授權數據的鏡像加自建呈現，並補上原站沒有的三層：台灣／香港／中國大陸地區、五家免費層深挖、中文說明。面向錢少、年輕、想免費使用 agent 的人。</p>
+<div class="meta">
+<span>數據查核：<b id="checked">…</b></span>
+<span>Agents：<b id="count">…</b></span>
+<span>授權：CC BY 4.0</span>
+<span>原始數據：<a href="data/atlas.json">data/atlas.json</a></span>
+</div>
+
+<div class="controls">
+<input id="q" type="search" placeholder="搜尋 agent、廠商或類型…">
+<select id="region"><option value="">全部地區（US/UK/EU）</option><option value="US">US 可用</option><option value="UK">UK 可用</option><option value="EU">EU 可用</option></select>
+<select id="free"><option value="">全部入口價</option><option value="free">免費可開始</option><option value="invite">邀請制</option></select>
+</div>
+<div class="wrap"><table>
+<thead><tr><th>Agent</th><th>廠商 · 類型</th><th>入口價</th><th>US</th><th>UK</th><th>EU</th><th>能力（有來源的 Yes）</th><th>查核</th></tr></thead>
+<tbody id="rows"><tr><td colspan="8">載入數據中…</td></tr></tbody>
+</table></div>
+<p><small>地區標籤：Yes＝消費者可用；Partly＝部分方案／裝置或分階段推出（邀請制屬此）；No＝官方排除；Unclear＝證據不足。能力只計有來源的 Yes，Open 格不猜。完整逐格來源見原始數據與原站。</small></p>
+
+<section>
+<h2>補位層：台灣／香港／中國大陸（原站未覆蓋，2026-12-26 查核）</h2>
+<div class="cards">
+<div class="card"><h3>Muse（Meta）</h3><p>台灣、香港 2026-12-09 正式開放，免 VPN、報道稱免綁卡；中國大陸未開放。</p><p><small>免費每週額度（發布說法約 1 億 tokens）；新帳號 48 小時內兌換邀請碼另得 10 億。</small></p></div>
+<div class="card"><h3>Xiaodou 小豆（豆包）</h3><p>中國大陸、中文原生，邀請制公測；不在 Atlas 冊上。</p><p><small>免費版不含 AI 個人助理；激活贈 30 天＋7,200 額度，之後標準版 ¥68/月起。</small></p></div>
+<div class="card"><h3>Wabi / Hark Pro</h3><p>開放註冊、免費含全部功能；官方無國家清單，Wabi 條款面向美國訪客，台／港／陸可用性需實測帳號。</p><p><small>兩家免費額度數字均未公布。</small></p></div>
+<div class="card"><h3>Cue（Manus）</h3><p>邀請制免費 early access；Manus 本體中國大陸無官方上架。</p><p><small>每週額度未公布，付費內購已出現。</small></p></div>
+</div>
+</section>
+
+<section>
+<h2>怎麼用這份底座</h2>
+<p>先看地區：你所在地區不可用的先排除。再看入口價：免費可開始者優先。最後看能力與「它會碰什麼、動手前問不問」——完整欄位在 <a href="data/atlas.json">atlas.json</a> 裡（touches / asks / watch / sources）。本鏡像每週自動同步原站數據，變化進 git 歷史，可 diff、可校正。</p>
+</section>
+
+<footer>
+<p>數據來源：<a href="https://www.personalagentatlas.com">Personal Agent Atlas</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授權，署名「Personal Agent Atlas」。本頁文字與設計為鏡像方自建，與原站無隸屬關係；agent 名稱屬各廠商。補位層內容查核於 2026-12-26，價格與額度會變，以各廠商官方頁為準。</p>
+</footer>
+</main>
+<script>
+const CAP={accounts:"郵箱/日曆",browser:"網站辦事",ownTime:"離線續跑",chat:"訊息軟體",calls:"打電話",pays:"購買/預訂",asksFirst:"先問再動",euData:"EU 數據",selfHost:"本地運行"};
+const LAB={yes:"Yes",partial:"Partly",no:"No",unclear:"Unclear"};
+let AGENTS=[];
+function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function render(){
+  const q=document.getElementById("q").value.toLowerCase(),r=document.getElementById("region").value,f=document.getElementById("free").value;
+  const rows=AGENTS.filter(a=>{
+    if(q&&!(a.name+" "+a.maker+" "+a.kind).toLowerCase().includes(q))return false;
+    if(r&&a.where[r]!=="yes")return false;
+    if(f==="free"&&!/free/i.test(a.entry))return false;
+    if(f==="invite"&&!/invite/i.test(a.entry))return false;
+    return true;
+  }).map(a=>{
+    const caps=Object.entries(a.can||{}).filter(([k,v])=>CAP[k]&&v.v==="yes").map(([k])=>CAP[k]).join("、")||"—";
+    const cell=v=>`<td class="${esc(v)}">${LAB[v]||esc(v)}</td>`;
+    return `<tr><td><b>${esc(a.name)}</b></td><td>${esc(a.maker)}<br><small>${esc(a.kind)}</small></td><td>${esc(a.entry)}</td>${cell(a.where.US)}${cell(a.where.UK)}${cell(a.where.EU)}<td>${esc(caps)}</td><td><small>${esc(a.checked)}</small></td></tr>`;
+  }).join("");
+  document.getElementById("rows").innerHTML=rows||'<tr><td colspan="8">無符合結果</td></tr>';
+}
+fetch("data/atlas.json").then(r=>r.json()).then(d=>{
+  AGENTS=d.agents;
+  document.getElementById("checked").textContent=d.checked;
+  document.getElementById("count").textContent=AGENTS.length;
+  render();
+}).catch(e=>{document.getElementById("rows").innerHTML='<tr><td colspan="8">數據載入失敗：'+esc(e.message)+"</td></tr>"});
+["q","region","free"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+</script>
+</body>
+</html>
