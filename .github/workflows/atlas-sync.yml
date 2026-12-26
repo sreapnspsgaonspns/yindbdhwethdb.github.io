@@ -1,0 +1,30 @@
+name: atlas-data-sync
+
+on:
+  schedule:
+    # Weekly, Wednesday 04:17 Asia/Taipei (Tuesday 20:17 UTC)
+    - cron: "17 20 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch atlas.json (CC BY 4.0)
+        id: sync
+        run: |
+          out="$(python3 atlas/sync-atlas.py)"
+          echo "$out"
+          echo "result=$out" >> "$GITHUB_OUTPUT"
+      - name: Commit if changed
+        if: startsWith(steps.sync.outputs.result, 'CHANGED')
+        run: |
+          git config user.name "atlas-sync"
+          git config user.email "atlas-sync@users.noreply.github.com"
+          git add atlas/data/atlas.json
+          git commit -m "atlas data sync: ${{ steps.sync.outputs.result }}"
+          git push
