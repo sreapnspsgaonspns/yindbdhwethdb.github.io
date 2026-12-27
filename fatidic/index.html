@@ -19,6 +19,7 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:v
 <p>方法：類比為本的預測報告。分清已核實事實／推斷／未知；每條預測可證偽、標明依據與修正條件。由所有人為所有人，完全開源，歡迎附來源修正。</p>
 <p>主標籤（回答第 7 條）：就業——agent 世界中人能做什麼、世界將如何。</p>
 <p>v2（2026-12-27，KK 框架審計）：P1–P5 原文保留不動；新增 KK 的時間層、不可複製性、場景、選項與篩選尺，及 P6–P7。KK 只作分類尺，不是權威；每把尺標明出處版本與已知反方。</p>
+<p>v3（2026-12-27，七位專家合議審計）：P1–P7 原文逐字保留；新增孫宇晨、塔勒布、聶輝華三把尺與 P8–P10，全部標明「v3 新增／v3 修正判讀」，不回寫原文。專家清單見 <a href="EXPERTS.md">EXPERTS.md</a>；定期預測校正排程見 <a href="SCHEDULE.md">SCHEDULE.md</a>。七把尺只作分類與證偽工具，不作權威背書。</p>
 <h2>一句話預測</h2>
 <p><b>消失的不是工作，是入門的梯子；人能做的事從「執行任務」上移到「定任務、驗結果、擔責任、縮短鏈條」。</b> 誰先免費、順手地用上 agent，誰先站上新梯子；梯子的分配，才是就業問題的本質。</p>
 <h2>已核實事實（依據）</h2>
@@ -48,6 +49,14 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:v
 <li><b>直接關係謀生（附反方，條件式推斷）</b>（v1／v2 的 1000 True Fans；v3 模型 7 局限）：不靠梯子崗位，靠 1000 個真粉絲的直接關係謀生——在 agent 場景裡對應「驗證者／策展者直接對用戶負責」。必須連帶反方：Karpf（2022）指它隱含人人每年有 100 美元閒錢花在愛好的富裕假設，算法平台反而把注意力集中到爆款；Lanier 的實證調研找不到完全靠粉絲直接供養、收入足以穩定養家的音樂人。所以這是條件式推斷，不是出路保證。</li>
 </ol>
 <p><b>月度校正用的 KK 檢查表</b>（對應預測，不新增儀器）：Atlas diff 查 P1（網站辦事、打電話）、P7（asksFirst）、P6（selfHost）；五家免費頁面 diff 查 P2；新詞掃描（驗證／審核／evals／human-in-the-loop 等招募詞）查 P4；「富人信號」查高價層是否在賣擔責、審計與隱私——Atlas 中 <code>euData</code>（數據駐留）僅 2 家 Yes，稀缺本身是信號，月度留意其變化。</p>
+<h2>專家合議審計（v3 新增，推斷層）</h2>
+<p>基準：<a href="EXPERTS.md">EXPERTS.md</a> 七位專家——KK 四版（見上節，不重複）加 v3 新增三位：孫宇晨（<code>0xquqi/sun-skill</code>，skill <code>justin-sun-perspective</code>，釘版 <code>f34609682095</code>）、塔勒布（<code>alchaincyf/taleb-skill</code>，skill <code>taleb-perspective</code> v1.0.0，釘版 <code>6045c4d8ad1e</code>）、聶輝華《基层中国的运行逻辑》（<code>ayi-ai/nie-grassroots-logic</code>，skill <code>nie-grassroots-logic</code>，釘版 <code>a2cbb9a1c450</code>）。三者都是第三方蒸餾 skill，不是本人核准言論；只取分類框架並連帶原 skill 記載的局限。聶輝華原框架域是中國基層治理，遷移到 agent 就業是 v3 類比推斷，不是原書主張。完整文字以 <a href="001-employment.md">001-employment.md</a> 為準。</p>
+<ol>
+<li><b>孫宇晨尺：增量、營地、牌桌與注意力</b>（元模型增量 vs 存量、模型5 登山營地、模型1 贏家通吃、模型4 注意力=質量、模型9 馬車法律管汽車）。<b>[v3 修正判讀]</b> P2 免費收緊與 P5 入門存量縮小，改問增長率與營地位置（免費獲客營地 → 付費營地）；驗證與例外處理是新營地，與入門崗收縮分開報。贏家通吃只作條件式推斷，模型1 自帶局限「並非所有市場都是贏家通吃」，與 P6 多樣性互相制衡。注意力尺警告 P4：聲量不等於採用。馬車法律尺解釋未知 3 的地區分化。局限連帶：該 skill 自載六大言行矛盾，信號要看實際流量與下注，不看金句。</li>
+<li><b>塔勒布尺：尾部、皮膚在場、林迪與槓鈴</b>（模型1 非對稱風險、模型3 Skin in the Game、模型4 林迪、模型5 Via Negativa、啟發式2 槓鈴、啟發式3 遍歷性、啟發式4 火雞問題、啟發式8 凸性試錯）。<b>[v3 修正判讀]</b> P5 除平均差距必報最壞群體；P7 的 asksFirst 只計確認者承擔實質後果者，由此引出 P8；林迪尺支持持照行業「受監督工具＋具名簽核」分行業判讀；Via Negativa＋槓鈴：先刪單一綁定，九成保底、一小成下注驗證。局限連帶：Kahneman 指其過度聚焦尾部，林迪會低估快速技術顛覆，Via Negativa 偏保守——尾部尺只用於斷梯問題，不取代平均數。</li>
+<li><b>聶輝華尺（遷移推斷）：資源、屬地、考核與含權量</b>（等級制資源配置、條塊以塊為主、壓力型體制、有限權力＋無限責任、含權量三因子、上下同治）。<b>[v3 修正判讀]</b> 資源跟權力走：P2 按中國大陸／台港／美歐分報；屬地責任落「塊」：驗證崗先長在承擔後果的本地機構；壓力型體制警告 P1 的指標膨脹（功能 Yes 不等於真實委派）；有限權力＋無限責任警告只有確認鈕沒有否決權的驗證崗；含權量三因子（級別＋管人＋管錢）操作化價值排序並評級 P4 新職位；上下同治引出 P9（只問本地口徑數字，不預報均勻落地）。局限：原書域為縣域治理，遷移以此為界。</li>
+</ol>
+<p><b>v3 月度檢查表</b>（完整協議見 <a href="SCHEDULE.md">SCHEDULE.md</a>）：Atlas diff 查 P1／P6／P7、五家免費頁按地區查 P2、營地與聲量折算、職位按屬地／含權量分欄、持照簽核掃描、P5 最壞群體與 P8 條款掃描、P9 本地數字掃描。每月 27 日 09:00（Asia/Taipei）運行，季度全表。</p>
 <h2>預測（可證偽）</h2>
 <div class=wrap><table><thead><tr><th>#</th><th>預測</th><th>期限</th><th>證偽條件</th><th>依據</th></tr></thead><tbody>
 <tr><td>P1</td><td>Atlas 44 家中「網站辦事」Yes 將由 28 家增至 ≥34 家，「打電話」Yes 由 12 家增至 ≥18 家</td><td>2027-06-27</td><td>屆時鏡像數據未達</td><td>事實 1 的能力擴散速度；類比一</td></tr>
@@ -57,6 +66,9 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:v
 <tr><td>P5</td><td>入門崗收縮、資深崗相對穩定的形狀在 2027 年的薪資／就業數據中延續（不反轉）</td><td>2027-12-27</td><td>數據顯示入門崗相對反彈</td><td>事實 3</td></tr>
 <tr><td>P6</td><td>Atlas 44 家中本地／自託管（<code>selfHost</code>）Yes 將由 8 家增至 ≥14 家</td><td>2027-12-27</td><td>屆時鏡像同口徑數據未達（同時報告總家數變化）</td><td>事實 1；選項尺＋類比三（本地運行是不被地區／邀請卡住的生產資料）</td></tr>
 <tr><td>P7</td><td>Atlas 44 家中「動手前先問」（<code>asksFirst</code>）Yes 將由 20 家增至 ≥26 家</td><td>2027-06-27</td><td>屆時鏡像同口徑數據未達（同時報告總家數變化）</td><td>事實 1；阿米什篩選尺；未知 3 的監管方向</td></tr>
+<tr><td>P8（v3 新增）</td><td>2027-12-27 前，至少一家五家追蹤平台或 Atlas 主流 agent 公開明文責任條款：操作者／第三方驗證者對 agent 輸出錯誤承擔可量化後果（賠償上限、付費擔保或執照責任）；僅寫「使用者自行承擔全部風險」的免責句不算</td><td>2027-12-27</td><td>檢索公開條款全文，無此類條款</td><td>塔勒布模型3 Skin in the Game；P7 計數含義校正</td></tr>
+<tr><td>P9（v3 新增）</td><td>2027-12-27 前，中國大陸官方統計或主流招聘平台年度報告，公開 22–25 歲／應屆生在高 AI 暴露崗位的相對就業數字（方向＋幅度可引），未知 2 由「無本地口徑」轉為「有本地口徑」</td><td>2027-12-27</td><td>無此類可引數字</td><td>聶輝華上下同治／雙均衡；未知 2</td></tr>
+<tr><td>P10（v3 新增）</td><td>2027-12-27 前，至少一家五家追蹤平台把「驗證／審核 agent 輸出」做成命名獨立產品層或認證（公開價格或名額），且主打擔責／審計而非節省時間</td><td>2027-12-27</td><td>五家皆無此類命名產品層或認證</td><td>孫宇晨模型5 登山營地；塔勒布林迪；與 P4 互補</td></tr>
 </tbody></table></div>
 <h2>推斷（標明為推斷）</h2>
 <ul>
@@ -64,6 +76,9 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:v
 <li>英語與邏輯／哲學訓練（回答第 2 條）是跨地區使用 agent 的通用鷹架，其回報率將高於單一工具技巧；工具會換，定任務的語言不換。</li>
 <li>耗能與依賴（回答第二位）將成為免費層收緊的第一藉口與真實約束；本地運行（Atlas 僅 8 家 Yes）與開源 agent 的相對價值上升。</li>
 <li>（v2，KK 場景尺＋直接關係謀生，條件式推斷）先進入 agent 場景的人可能先拿到驗證與例外處理的活；靠直接關係謀生（1000 真粉絲式）成立的前提是有人願意為擔責付錢，此前提有實證反方（Karpf／Lanier），不成立時這條作廢。</li>
+<li>（v3，塔勒布槓鈴＋Via Negativa，推斷）個人最優形狀：九成資源保不可破產的底盤，一小成下注驗證／例外處理；先刪單一綁定再加法。</li>
+<li>（v3，聶輝華含權量，推斷）管錢、管人、定級別的崗位含權量高、純執行低；新職位先按含權量評級，再談數量。</li>
+<li>（v3，孫宇晨增量，條件式推斷）看增長率與下一個營地，不看存量頭銜；若市場不贏家通吃則多營地共存，本條只作條件句。</li>
 </ul>
 <h2>未知</h2>
 <ul>
@@ -73,16 +88,20 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);color:v
 <li>能源價格與算力供給是否先於能力成為瓶頸。</li>
 <li>KK 框架自身的偏差：Protopia 容易被拿來為不作為辯護（v3 模型 1 局限記載）；Technium 的目的論受 Coyne 等生物學批評（v4）。本報告只用 KK 作分類尺，不作方向保證。</li>
 <li>Generatives 八種裡，哪幾種在本地勞動市場真正被付錢，沒有本地數據。</li>
+<li>（v3）專家尺衝突的裁決規則未定：孫宇晨贏家通吃、聶輝華屬地分化、KK 選項擴散可同測不同結論；月度三欄並報，不強行合一。</li>
+<li>（v3）中國本地的 agent 責任落點（平台條款 vs 屬地責任）尚無公開案例，P8、P9 待證。</li>
 </ul>
 <h2>給普通人的今晚一步（由預測收斂）</h2>
 <p>不學工具，先占生產資料：在你所在地區選一家免費 agent（台／港先 Muse 並在 48 小時內兌換邀請碼；大陸先小豆試用；美／歐先 Wabi 或 Hark），派一件真實小事，親自驗結果。梯子換了，先站上去再談方向。</p>
 <p>再補 KK 的提問尺（v3 模型 6：答案會變免費，問題升值；Rule of 3 三次追問）：派事之前先把問題寫三層——表面要什麼、真正要解決什麼、怎樣才算驗證通過。第三層寫不出來，任務還沒定好，先別派。選 agent 時挑打開後續選項的（可匯出、可攜、能換），不挑綁最死的那家。</p>
+<p>再補 v3 三尺合併版：塔勒布槓鈴（九成保底、一成下注驗證／例外）、聶輝華權責對稱（只接有否決權的驗證，拒絕只有確認鈕的無限責任）、孫宇晨增量（選下一個營地：增長率大於現在的頭銜）。先刪最危險的單一綁定，再派事。</p>
 <h2>校正紀錄</h2>
 <ul>
 <li>2026-12-27 v1 發表。月度校正查 P2 與 Atlas diff；季度校正查全部預測，錯了改預測不改事實，修正寫在此處並保留原文。</li>
 <li>2026-12-27 v2 KK 框架審計（同日）：P1–P5 原文保留；新增時間層／不可複製／場景／選項／篩選／命名六尺、月度 KK 檢查表、P6–P7，未知新增第 5、6 條。框架來源為 fork 的 kevin-kelly-skill-library 四版 skill，局限與反方連帶記載。</li>
+<li>2026-12-27 v3 七位專家合議審計（同日）：P1–P7 原文逐字保留；新增孫、塔勒布、聶三尺、v3 月度檢查表、P8–P10，未知新增第 7、8 條。清單見 <a href="EXPERTS.md">EXPERTS.md</a>，排程見 <a href="SCHEDULE.md">SCHEDULE.md</a>（每月 27 日 09:00 Asia/Taipei，下次 2027-01-27）。</li>
 </ul>
 <h2>來源</h2>
-<p>Personal Agent Atlas 數據（CC BY 4.0，checked 2026-12-26，鏡像 yindbdhwethdb.github.io/atlas/）；本計劃五家免費層調查（2026-12-26）；Stanford Digital Economy Lab／HAI、PwC、Anthropic Economic Index 經公開報道轉述（2026）。外部數字為轉述口徑，校正時回溯原始研究。 KK 框架（v2）：Te-chen/kevin-kelly-skill-library 四版 skill 原文（v1 十二必然／失控／科技想要什麼；v2 Technium／長期樂觀／可能性空間／Scenius；v3 Protopia／時間層／選項／阿米什篩選／Becoming／提問＞答案／不可複製；v4 Technium／Protopia／蜂群／Generatives／選擇性採納），fork 於 sreapnspsgaonspns/kevin-kelly-skill-library；各版原作者與許可見該庫 NOTICE.md。</p>
-<footer><p>原文 Markdown：<a href="001-employment.md">001-employment.md</a>｜數據底座：<a href="../atlas/">Personal Agent Atlas 數據鏡像</a>（CC BY 4.0）。完全開源，歡迎附來源修正；校正保留原文。</p></footer>
+<p>Personal Agent Atlas 數據（CC BY 4.0，checked 2026-12-26，鏡像 yindbdhwethdb.github.io/atlas/）；本計劃五家免費層調查（2026-12-26）；Stanford Digital Economy Lab／HAI、PwC、Anthropic Economic Index 經公開報道轉述（2026）。外部數字為轉述口徑，校正時回溯原始研究。 KK 框架（v2）：Te-chen/kevin-kelly-skill-library 四版 skill 原文（v1 十二必然／失控／科技想要什麼；v2 Technium／長期樂觀／可能性空間／Scenius；v3 Protopia／時間層／選項／阿米什篩選／Becoming／提問＞答案／不可複製；v4 Technium／Protopia／蜂群／Generatives／選擇性採納），fork 於 sreapnspsgaonspns/kevin-kelly-skill-library；各版原作者與許可見該庫 NOTICE.md。 v3 三專家：孫宇晨 <a href="https://github.com/0xquqi/sun-skill">0xquqi/sun-skill</a>（釘版 <code>f34609682095</code>）、塔勒布 <a href="https://github.com/alchaincyf/taleb-skill">alchaincyf/taleb-skill</a>（釘版 <code>6045c4d8ad1e</code>，MIT）、聶輝華 <a href="https://github.com/ayi-ai/nie-grassroots-logic">ayi-ai/nie-grassroots-logic</a>（釘版 <code>a2cbb9a1c450</code>）；完整出處見 <a href="EXPERTS.md">EXPERTS.md</a>。</p>
+<footer><p>原文 Markdown：<a href="001-employment.md">001-employment.md</a>｜<a href="EXPERTS.md">專家清單 EXPERTS.md</a>｜<a href="SCHEDULE.md">排程協議 SCHEDULE.md</a>｜數據底座：<a href="../atlas/">Personal Agent Atlas 數據鏡像</a>（CC BY 4.0）。完全開源，歡迎附來源修正；校正保留原文。</p></footer>
 </main></body></html>

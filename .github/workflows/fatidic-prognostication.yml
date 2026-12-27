@@ -1,0 +1,31 @@
+name: fatidic-prognostication
+
+# Monthly prediction-correction evidence run for Fatidic 001 (see fatidic/SCHEDULE.md).
+# Cron is UTC; 01:00 UTC on the 27th = 09:00 Asia/Taipei. Quarterly full checks
+# (27 Mar / Jun / Sep / Dec) use the same run. This workflow only gathers
+# evidence and opens the monthly tracking issue; it never rewrites predictions.
+on:
+  schedule:
+    - cron: "0 1 27 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  prognosticate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect prediction evidence from Atlas mirror
+        run: |
+          python3 fatidic/scripts/check_predictions.py | tee prognostication-report.md
+          cat prognostication-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Open monthly tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Fatidic 001 prognostication check $(date -u +%Y-%m)" \
+            --body-file prognostication-report.md
