@@ -22,6 +22,13 @@ jobs:
         run: |
           python3 fatidic/scripts/check_predictions.py | tee prognostication-report.md
           cat prognostication-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence report
+        uses: actions/upload-artifact@v4
+        with:
+          name: fatidic-prognostication-report
+          path: prognostication-report.md
+      # Requires Issues enabled on this fork (Settings > Features). If issues are
+      # disabled the job fails here but the report artifact above is still kept.
       - name: Open monthly tracking issue
         env:
           GH_TOKEN: ${{ github.token }}
