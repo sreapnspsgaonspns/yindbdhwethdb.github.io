@@ -49,6 +49,10 @@ All seven are third-party distilled skills, not the people themselves — the re
 
 Fatidic is not publish-and-forget. **Every month on the 27th at 09:00 (Asia/Taipei) — next run 2027-01-27** — we re-check the predictions against fresh evidence: the Atlas data diff, the five tracked platforms' free tiers by region, job-posting scans, and liability-terms scans. Four times a year (27 Mar / Jun / Sep / Dec) the whole table is reviewed. Protocol and per-prediction instruments: [`fatidic/SCHEDULE.md`](fatidic/SCHEDULE.md). Evidence is collected automatically by the GitHub Actions workflow `fatidic-prognostication`, which also opens a monthly tracking issue — watch this repo and you will see each month's check arrive.
 
+## An additional lens: agency and memory sovereignty
+
+A new cross-reading of Fatidic 001 asks who benefits from agent automation, who can refuse or exit, who carries responsibility, and whether new entrants still get a real work ladder. It draws only a conceptual lens from the anonymous [Immortality · A Protracted-Strategy Program](https://github.com/sujmao/immortality-strategy/tree/0e60bba921c8f2272b63772c3e43b5ed44534dc5); it does not treat that project’s immortality claims as evidence, add predictions, or alter P1–P10. No worker interviews were conducted, so affected people’s views remain an open evidence gap. Read the full [agency and memory-sovereignty lens](fatidic/IMMORTALITY-STRATEGY-LENS.md).
+
 ## Follow along
 
 - **Watch** this repository to see each monthly correction as an issue and a commit.
@@ -67,7 +71,7 @@ No credentials, no paywall, no insider knowledge needed — a checkable claim wi
 
 ## What's in this repo
 
-- [`fatidic/`](fatidic/) — Fatidic Science samples. `001-employment.md` is the source text, `index.html` is its live rendering, `EXPERTS.md` the combined expert list, `SCHEDULE.md` the prognostication protocol, `scripts/` the monthly evidence checker.
+- [`fatidic/`](fatidic/) — Fatidic Science samples. `001-employment.md` is the source text, `index.html` is its live rendering, `EXPERTS.md` the combined expert list, `SCHEDULE.md` the prognostication protocol, `IMMORTALITY-STRATEGY-LENS.md` the agency and memory-sovereignty cross-reading, and `scripts/` the monthly evidence checker.
 - [`atlas/`](atlas/) — mirror of Personal Agent Atlas data (CC BY 4.0, checked 2026-12-26), the counted evidence base for predictions P1, P6 and P7.
 - [`mona/`](mona/) and [`winc/`](winc/) — earlier study mirrors kept intact (see Provenance).
 
